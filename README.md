@@ -20,7 +20,7 @@
 - ⚙️ I work between the model and the machine: MoE inference and expert streaming, KV-cache compression, distributed training and RL rollout, GPU compilers and kernels.
 - 🔬 Upstream-first: reproduce the failure in the real stack, fix it there, and ship the regression test with before/after numbers.
 
-### 🛠️ Public merged upstream — 30 PRs across 17 projects
+### 🛠️ Public merged upstream — 33 PRs across 17 projects
 
 <p align="center">
   <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"></a>
@@ -47,13 +47,13 @@
 
 | Project | What I fixed | PR |
 | --- | --- | --- |
-| **vLLM** | int4 per-token-head KV cache now runs on head sizes that are not powers of two (Phi-3, head = 96) instead of aborting engine startup | [#56198](https://github.com/vllm-project/vllm/pull/56198) |
-| **SGLang** | a failing DeepEP import-time host check no longer kills every server process, including dense models that never use DeepEP | [#40671](https://github.com/sgl-project/sglang/pull/40671) |
+| **vLLM** | SM100 Qwen4-35B-A3B decode optimization with a 1D `hc_combine_norm` kernel, `hc_down_silu` PDL weight prefetch for `M <= 4`, and BF16 skinny GEMM plans (+3.1% standard / +3.2% MTP3 decode throughput on B200); int4 per-token-head KV cache now runs on non-power-of-two head sizes (Phi-3, head = 96) instead of aborting startup | [#71876](https://github.com/vllm-project/vllm/pull/71876) · [#56198](https://github.com/vllm-project/vllm/pull/56198) |
+| **SGLang** | a failing DeepEP import-time host check no longer kills every server process, including dense models that never use DeepEP; fixed the Qwen4-35B-A3B cookbook source installation instructions | [#40671](https://github.com/sgl-project/sglang/pull/40671) · [#55206](https://github.com/sgl-project/sglang/pull/55206) |
 | **FlashAttention** | SM90 forward tile fitted to the block-sparse block size (8 → 32 of 40 configurations work); causal mask skipped on unmasked KV blocks (580 → 477 instructions per loop) | [#2903](https://github.com/Dao-AILab/flash-attention/pull/2903) · [#2904](https://github.com/Dao-AILab/flash-attention/pull/2904) |
 | **vLLM-Omni** | block-sparse attention in the Qwen2.5-Omni Token2Wav DiT, replacing a dense mask over 4,000 keys (DiT 10.8 s → 2.87 s); a stray audio placeholder is rejected instead of crashing the engine | [#7975](https://github.com/vllm-project/vllm-omni/pull/7975) · [#7959](https://github.com/vllm-project/vllm-omni/pull/7959) |
 | **LMCache** | the allocator rejects invalid sizes instead of silently emptying the cache; lazy `%`-format logging enforced | [#5117](https://github.com/LMCache/LMCache/pull/5117) · [#5125](https://github.com/LMCache/LMCache/pull/5125) |
 | **colibri** | multi-drive expert streaming for the 510 GB DeepSeek-V4.1 container; OpenMP team sizing in four engines that were 18.7× slower without it; plan and engine made to agree | [#1522](https://github.com/JustVugg/colibri/pull/1522) · [#1517](https://github.com/JustVugg/colibri/pull/1517) · [#1526](https://github.com/JustVugg/colibri/pull/1526) |
-| **FlashInfer** | strided `indptr` / `indices` / `last_page_len` metadata is made contiguous in `plan()`, preventing illegal memory accesses and wrong output across ragged, paged, and sparse attention backends | [#5385](https://github.com/flashinfer-ai/flashinfer/pull/5385) |
+| **FlashInfer** | tinygemm PDL+bias kernels (`tinygemm2`, SM100/103/107, and 30 generated tcgen05/wgmma kernels) now perform the PDL wait before reading bias to prevent stale loads; strided `indptr` / `indices` / `last_page_len` metadata is made contiguous in `plan()`, preventing illegal memory accesses across ragged, paged, and sparse attention backends | [#9145](https://github.com/flashinfer-ai/flashinfer/pull/9145) · [#5385](https://github.com/flashinfer-ai/flashinfer/pull/5385) |
 
 #### 🧩 Compilers and frameworks
 
