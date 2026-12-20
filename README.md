@@ -90,6 +90,10 @@ Every merged fix ships with a reproducer or regression test. Write-ups for each 
 
 #### First author
 
+- **Where Does the Entropy Go?** — [*Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards*](https://arxiv.org/abs/2612.19194) — sole author, arXiv 2026
+- **StudentProbe** — [*StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration*](https://arxiv.org/abs/2612.10628) — first author, arXiv 2026
+- **MemWin** — [*MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss*](https://arxiv.org/abs/2612.10626) — first author, arXiv 2026
+- **Run Exact, Rest Compressed** — [*Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving*](https://arxiv.org/abs/2612.07603) — first author, arXiv 2026
 - **Late Activation** — [*Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models*](https://arxiv.org/abs/2612.02142) — first author, arXiv 2026
 - **Refresh or Reweight?** — [*Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning*](https://arxiv.org/abs/2612.02058) — first author, arXiv 2026
 - **FlyingStart** — [*FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models*](https://arxiv.org/abs/2611.34492) — first author, arXiv 2026
