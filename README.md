@@ -20,7 +20,7 @@
 - ⚙️ I work between the model and the machine: MoE inference and expert streaming, KV-cache compression, distributed training and RL rollout, GPU compilers and kernels.
 - 🔬 Upstream-first: reproduce the failure in the real stack, fix it there, and ship the regression test with before/after numbers.
 
-### 🛠️ Public merged upstream — 33 PRs across 17 projects
+### 🛠️ Public merged upstream — 35 PRs across 17 projects
 
 <p align="center">
   <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"></a>
@@ -68,7 +68,7 @@
 
 | Project | What I fixed | PR |
 | --- | --- | --- |
-| **DeepSpeed** | ZeRO-3 rollout deadlock from unsynchronized generation stopping; Hybrid Engine falls back on unsupported architectures (H200, MI250); rollout early stopping synchronized across ZeRO-3 subgroups; GPT-NeoX QKV layout changes kept through ZeRO-3 repartitioning | [#8264](https://github.com/deepspeedai/DeepSpeed/pull/8264) · [#8265](https://github.com/deepspeedai/DeepSpeed/pull/8265) · [#8390](https://github.com/deepspeedai/DeepSpeed/pull/8390) · [#8392](https://github.com/deepspeedai/DeepSpeed/pull/8392) |
+| **DeepSpeed** | ZeRO-3 rollout deadlock from unsynchronized generation stopping; Hybrid Engine falls back on unsupported architectures (H200, MI250); rollout early stopping synchronized across ZeRO-3 subgroups; GPT-NeoX QKV layout changes kept through ZeRO-3 repartitioning; affine ZeRO-3 weight-sync building block for tensor-parallel inference copies | [#8264](https://github.com/deepspeedai/DeepSpeed/pull/8264) · [#8265](https://github.com/deepspeedai/DeepSpeed/pull/8265) · [#8390](https://github.com/deepspeedai/DeepSpeed/pull/8390) · [#8392](https://github.com/deepspeedai/DeepSpeed/pull/8392) · [#9045](https://github.com/deepspeedai/DeepSpeed/pull/9045) |
 | **Megatron-LM** | MoE checkpoint shards with prepended layer/expert axes take the DCP checkpointable path instead of enumerating the global shard grid: state-dict conversion 165× faster, async-save blocking 3.4× shorter on 8×H200, identical metadata | [#7287](https://github.com/NVIDIA/Megatron-LM/pull/7287) |
 | **verl** | FSDP value-head critic loading restored after TRL relocated its value-head classes | [#7625](https://github.com/verl-project/verl/pull/7625) |
 | **Liger-Kernel** | cross-entropy no longer overwrites caller-owned logits for ignored targets when no gradient is needed | [#1604](https://github.com/linkedin/Liger-Kernel/pull/1604) |
