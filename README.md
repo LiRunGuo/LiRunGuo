@@ -106,6 +106,7 @@ Every merged fix ships with a reproducer or regression test. Write-ups for each 
 #### Co-author
 
 - **FinVault** — [*FinVault: Benchmarking financial agent safety in execution-grounded environments*](https://arxiv.org/abs/2601.07853) — co-first author, arXiv 2026 · [code](https://github.com/aifinlab/FinVault)
+- **VeriBRT** — [*VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction*](https://arxiv.org/abs/2612.33162) — co-author, arXiv 2026
 - **The Last Mile to the Real World** — [*The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks*](https://arxiv.org/abs/2611.07461) — co-author, arXiv 2026
 
 ### 🧰 Building
