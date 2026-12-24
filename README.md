@@ -90,6 +90,7 @@ Every merged fix ships with a reproducer or regression test. Write-ups for each 
 
 #### First author
 
+- **LoopLattice** — [*Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models*](https://arxiv.org/abs/2612.33353) — first author, arXiv 2026
 - **Where Does the Entropy Go?** — [*Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards*](https://arxiv.org/abs/2612.19194) — sole author, arXiv 2026
 - **StudentProbe** — [*StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration*](https://arxiv.org/abs/2612.10628) — first author, arXiv 2026
 - **MemWin** — [*MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss*](https://arxiv.org/abs/2612.10626) — first author, arXiv 2026
