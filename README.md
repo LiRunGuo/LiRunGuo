@@ -90,8 +90,6 @@ Every merged fix ships with a reproducer or regression test. Write-ups for each 
 
 #### First author
 
-- **StudentProbe** — [*StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration*](https://arxiv.org/abs/2612.10628) — first author, arXiv 2026
-- **MemWin** — [*MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss*](https://arxiv.org/abs/2612.10626) — first author, arXiv 2026
 - **Late Activation** — [*Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models*](https://arxiv.org/abs/2612.02142) — first author, arXiv 2026
 - **Refresh or Reweight?** — [*Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning*](https://arxiv.org/abs/2612.02058) — first author, arXiv 2026
 - **PackLoop** — [*PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency*](https://arxiv.org/abs/2611.30205) — first author, arXiv 2026
