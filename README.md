@@ -93,7 +93,6 @@ Every merged fix ships with a reproducer or regression test. Write-ups for each 
 - **Late Activation** — [*Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models*](https://arxiv.org/abs/2612.02142) — first author, arXiv 2026
 - **Refresh or Reweight?** — [*Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning*](https://arxiv.org/abs/2612.02058) — first author, arXiv 2026
 - **PackLoop** — [*PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency*](https://arxiv.org/abs/2611.30205) — first author, arXiv 2026
-- **GPTQ under random rotation** — [*How Much Does Random Rotation Help GPTQ? Sharp Worst-Case Rate Gaps in the High-Rate Regime*](https://arxiv.org/abs/2611.01669) — first author, arXiv 2026
 - **BreadthKV** — [*Spend Bytes on Breadth: Precision-Count Trade-offs for Decode-Time KV Compression in Long Chain-of-Thought Reasoning*](https://arxiv.org/abs/2610.05685) — first author, arXiv 2026
 
 #### Co-author
